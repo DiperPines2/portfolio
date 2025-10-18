@@ -1,9 +1,17 @@
+import Avatar from "../../components/Avatar"
+import Paragrafo from "../../components/Paragrafo"
 import Titulo from "../../components/Titulo"
+import { BotaoTema, Descricao, SidebarContainer } from "./styles"
 
 const Sidebar = () => (
     <aside>
-        <img src="https://github.com/DiperPines2.png" alt="" />
-        <Titulo fontSize={20}>DiperPines2</Titulo> {/*dentro de 'Titulo' temos o Children*/}
+        <SidebarContainer>
+            <Avatar />
+            <Titulo fontSize={20}>Wander</Titulo> {/*dentro de 'Titulo' temos o Children*/}
+            <Paragrafo tipo="secundario" fontSize={16} >DiperPines2</Paragrafo>
+            <Descricao tipo="principal" fontSize={12}>Engenheiro Front-end</Descricao>
+            <BotaoTema>Trocar Tema</BotaoTema>
+        </SidebarContainer>
     </aside>
 )
 
