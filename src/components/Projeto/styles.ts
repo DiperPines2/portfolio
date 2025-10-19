@@ -1,23 +1,20 @@
 import styled from "styled-components";
+import { Theme } from "../../themes/dark";
 
 export const Card = styled.div`
-    border: 1px solid #c1c1c1;
+    border: 1px solid ${(props) => (props.theme as Theme).corDaBorda};
     padding: 16px;
 `
 
 export const LinkBotao = styled.a`
     display: inline-block;
-    background-color: #0071e3;
+    background-color: ${(props) => (props.theme as Theme).corDeFundoBotao};
     color: #fff;
     padding: 8px;
     text-decoration: none;
     display: inline-block;
     margin-top: 24px;
-
-    &:hover {
-        background-color: #005bb5;
-        cursor: pointer;
-    }
+    cursor: pointer;
 `
 
 
